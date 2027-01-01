@@ -1,7 +1,7 @@
 idea,workload,variant,p95_ttft_ms,p95_gap_ms,makespan_ms,exact_min,speedup,eligible,points_of_20,peak_MiB,batch_forwards,fallbacks
-idea_20_exact,burst,baseline,8680,,12229,1.0,1.0,True,10.0,3116,0,0
-idea_20_exact,burst,ablation,6567,,9873,1.0,1.32,True,13.22,3142,0,0
-idea_20_exact,burst,optimized,4044,,6131,1.0,2.15,True,20.0,3112,0,0
-idea_20_exact,pressure,baseline,13080,430.3,14576,1.0,1.0,True,10.0,3126,0,0
-idea_20_exact,pressure,ablation,9555,351.5,11176,1.0,1.22,True,12.24,3221,0,0
-idea_20_exact,pressure,optimized,6745,182.6,7830,1.0,2.36,True,20.0,3196,0,0
+idea_20_exact,burst,baseline,8308,,11620,1.0,1.0,True,10.0,3116,0,0
+idea_20_exact,burst,ablation,5986,,9126,1.0,1.39,True,13.88,3142,0,0
+idea_20_exact,burst,optimized,4013,,6084,1.0,2.07,True,20.0,3112,0,0
+idea_20_exact,pressure,baseline,12020,348.1,13669,1.0,1.0,True,10.0,3126,0,0
+idea_20_exact,pressure,ablation,8778,238.7,10188,1.0,1.46,True,14.58,3221,0,0
+idea_20_exact,pressure,optimized,6674,179.8,7752,1.0,1.94,True,19.36,3196,0,0
