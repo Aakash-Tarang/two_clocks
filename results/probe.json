@@ -1,0 +1,136 @@
+{
+  "environment": {
+    "gpu": "Tesla T4",
+    "torch": "2.12.0+cu126",
+    "transformers": "5.15.1",
+    "target_revision": "8faed761d45a263340a0528343f099c05c9a4323"
+  },
+  "graph_error": null,
+  "bits_eager_vs_transformers": {
+    "tokens": 0,
+    "kv_values": 0
+  },
+  "bits_graph_vs_transformers": {
+    "tokens": 0,
+    "kv_values": 0
+  },
+  "row_mismatch": {
+    "norm x2": "0/175104",
+    "norm x3": "0/262656",
+    "norm x4": "8/350208",
+    "norm x5": "8/437760",
+    "norm x6": "12/525312",
+    "norm x7": "12/612864",
+    "norm x8": "16/700416",
+    "q x2": "770/86016",
+    "q x3": "1229/129024",
+    "q x4": "1660/172032",
+    "q x5": "2050/215040",
+    "q x6": "2422/258048",
+    "q x7": "2850/301056",
+    "q x8": "3197/344064",
+    "k x2": "94/14336",
+    "k x3": "136/21504",
+    "k x4": "197/28672",
+    "k x5": "256/35840",
+    "k x6": "15965/43008",
+    "k x7": "18561/50176",
+    "k x8": "21345/57344",
+    "v x2": "135/14336",
+    "v x3": "207/21504",
+    "v x4": "281/28672",
+    "v x5": "359/35840",
+    "v x6": "20103/43008",
+    "v x7": "23428/50176",
+    "v x8": "26742/57344",
+    "o x2": "775/86016",
+    "o x3": "1196/129024",
+    "o x4": "1566/172032",
+    "o x5": "1923/215040",
+    "o x6": "2288/258048",
+    "o x7": "2656/301056",
+    "o x8": "3049/344064",
+    "gate x2": "2940/501760",
+    "gate x3": "4390/752640",
+    "gate x4": "5927/1003520",
+    "gate x5": "7505/1254400",
+    "gate x6": "9038/1505280",
+    "gate x7": "10688/1756160",
+    "gate x8": "12089/2007040",
+    "up x2": "4546/501760",
+    "up x3": "6737/752640",
+    "up x4": "8957/1003520",
+    "up x5": "11224/1254400",
+    "up x6": "13424/1505280",
+    "up x7": "15714/1756160",
+    "up x8": "17975/2007040",
+    "down x2": "3604/86016",
+    "down x3": "5459/129024",
+    "down x4": "7361/172032",
+    "down x5": "9084/215040",
+    "down x6": "10945/258048",
+    "down x7": "12744/301056",
+    "down x8": "14557/344064",
+    "head x2": "4578/303872",
+    "head x3": "5977/455808",
+    "head x4": "9325/607744",
+    "head x5": "12288/759680",
+    "head x6": "14388/911616",
+    "head x7": "15761/1063552",
+    "head x8": "19552/1215488"
+  },
+  "row_invariant_ops": [],
+  "rowbatch_graph_error": null,
+  "timing": {
+    "transformers decode": {
+      "total_ms": 34.71,
+      "host_ms": 32.54
+    },
+    "transformers chunk 128": {
+      "total_ms": 39.62,
+      "host_ms": 36.9
+    },
+    "lean eager decode": {
+      "total_ms": 29.47,
+      "host_ms": 27.13
+    },
+    "lean eager chunk 128": {
+      "total_ms": 25.56,
+      "host_ms": 24.83
+    },
+    "lean eager 8 rows, nothing batched": {
+      "total_ms": 173.26,
+      "host_ms": 154.03
+    },
+    "lean graph decode": {
+      "total_ms": 19.7,
+      "host_ms": 9.17
+    },
+    "lean graph chunk 128": {
+      "total_ms": 25.29,
+      "host_ms": 5.6
+    },
+    "lean graph 8 rows, nothing batched": {
+      "total_ms": 237.44,
+      "host_ms": 219.21
+    },
+    "lean graph 8 rows batched": {
+      "total_ms": 70.66,
+      "host_ms": 68.26
+    }
+  },
+  "predicted_points_of_70_if_exact": {
+    "idea_13_nofallback_k1": 68.1,
+    "idea_20_exact": 68.9,
+    "idea_21_exact_slice14": 68.5,
+    "idea_22_exact_slice20": 69.1,
+    "idea_23_exact_slice56": 66.5,
+    "idea_24_rowbatch": 69.7
+  },
+  "simulator_costs": {
+    "decode": 19.7,
+    "chunk": 25.29,
+    "extra_row": 7.279999999999999,
+    "launch": 9.17
+  }
+}

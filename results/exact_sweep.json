@@ -1,0 +1,117 @@
+{
+ "environment": {
+  "gpu": "Tesla T4",
+  "torch": "2.12.0+cu126",
+  "transformers": "5.15.1",
+  "target_revision": "8faed761d45a263340a0528343f099c05c9a4323"
+ },
+ "result": {
+  "idea_13_nofallback_k1": {
+   "wrong": 5,
+   "requests": 300,
+   "rate_95ci": [
+    0.0071,
+    0.0384
+   ],
+   "chance_a_14_request_trace_is_spoiled": 0.21,
+   "details": [
+    [
+     "burst/9000",
+     "r2a607a6d3e",
+     2
+    ],
+    [
+     "pressure/9013",
+     "r70e99c8f86",
+     23
+    ],
+    [
+     "burst/9014",
+     "rd6cecd267f",
+     15
+    ],
+    [
+     "pressure/9015",
+     "r2ce30b8c92",
+     3
+    ],
+    [
+     "pressure/9015",
+     "r8563a43d67",
+     18
+    ]
+   ]
+  },
+  "idea_20_exact": {
+   "wrong": 0,
+   "requests": 300,
+   "rate_95ci": [
+    0.0,
+    0.0126
+   ],
+   "chance_a_14_request_trace_is_spoiled": 0.0,
+   "details": []
+  },
+  "idea_22_exact_slice20": {
+   "wrong": 0,
+   "requests": 300,
+   "rate_95ci": [
+    0.0,
+    0.0126
+   ],
+   "chance_a_14_request_trace_is_spoiled": 0.0,
+   "details": []
+  },
+  "idea_24_rowbatch": {
+   "wrong": 8,
+   "requests": 300,
+   "rate_95ci": [
+    0.0136,
+    0.0517
+   ],
+   "chance_a_14_request_trace_is_spoiled": 0.315,
+   "details": [
+    [
+     "burst/9000",
+     "r2a607a6d3e",
+     2
+    ],
+    [
+     "burst/9002",
+     "r1967df2d6a",
+     14
+    ],
+    [
+     "pressure/9005",
+     "r055b8b8751",
+     33
+    ],
+    [
+     "burst/9006",
+     "rbf7993cd22",
+     45
+    ],
+    [
+     "pressure/9007",
+     "rf662cff289",
+     27
+    ],
+    [
+     "pressure/9013",
+     "r70e99c8f86",
+     23
+    ],
+    [
+     "pressure/9013",
+     "r2094ad7e6e",
+     31
+    ],
+    [
+     "burst/9014",
+     "rd6cecd267f",
+     15
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,2 @@
+# No judge-time dependencies beyond benchmark/requirements-t4.txt.
+# For local tests and plots only: pytest pandas matplotlib
